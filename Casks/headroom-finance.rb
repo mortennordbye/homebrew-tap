@@ -1,9 +1,9 @@
 cask "headroom-finance" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.71.0"
-  sha256 arm:   "f072276f60b4a9bff7cd29ac3479b7cacf69ac4751aea2f976c2aafc027cdf93",
-         intel: "f18b32f86b82054f3dd0d785ba5227bbe9819862a071eed8ec0d04720b9d2446"
+  version "3.72.0"
+  sha256 arm:   "0929b485676214f961771825ae8daabef79d97ec81710d7167a4087900f0cbdc",
+         intel: "754ca5cdb04b428a8b083d03bfca23bd27e44b8769c4d640b190e6deda60cfee"
 
   url "https://github.com/mortennordbye/headroom/releases/download/v#{version}/Headroom-#{version}-#{arch}.dmg"
   name "Headroom"
